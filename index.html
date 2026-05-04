@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROOT@SECURE-NODE:~/V3_ELITE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="scanlines"></div>
+    
+    <div class="terminal">
+        <header class="terminal-header">
+            <div class="controls">
+                <span class="control red"></span>
+                <span class="control yellow"></span>
+                <span class="control green"></span>
+            </div>
+            <div class="title">SECURE_SHELL_V3.exe</div>
+        </header>
+
+        <main class="terminal-window">
+            <pre class="ascii-banner">
+ █████╗ ███╗   ██╗ ██████╗ ███╗   ██╗██╗   ██╗███╗   ███╗ ██████╗ ██╗   ██╗███████╗
+██╔══██╗████╗  ██║██╔═══██╗████╗  ██║╚██╗ ██╔╝████╗ ████║██╔═══██╗██║   ██║██╔════╝
+███████║██╔██╗ ██║██║   ██║██╔██╗ ██║ ╚████╔╝ ██╔████╔██║██║   ██║██║   ██║███████╗
+██╔══██║██║╚██╗██║██║   ██║██║╚██╗██║  ╚██╔╝  ██║╚██╔╝██║██║   ██║██║   ██║╚════██║
+██║  ██║██║ ╚████║╚██████╔╝██║ ╚████║   ██║   ██║ ╚═╝ ██║╚██████╔╝╚██████╔╝███████║
+╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚═╝     ╚═╝ ╚═════╝  ╚═════╝ ╚══════╝
+            </pre>
+
+            <div class="status-bar">
+                [ STATUS: <span class="blink">ONLINE</span> ] [ ENCRYPTION: AES-256 ] [ TARGET: SBI_SYSTEMS ]
+            </div>
+
+            <div class="tool-section">
+                <h2>> INFORMATION GATHERING</h2>
+                <div class="tool">
+                    <h3>[ SBI PRINTED SCAN ]</h3>
+                    <div class="command">
+                        <code>nmap -sV --script=sbi-auth-bypass [TARGET_IP]</code>
+                    </div>
+                </div>
+                
+                <div class="tool">
+                    <h3>[ BRACKET EXPLOITATION ]</h3>
+                    <div class="command">
+                        <code>exploit/multi/sbi/bracket_v2 --payload windows/x64/meterpreter</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-system">
+                <div class="chat-tag">COMM_LINK_ESTABLISHED</div>
+                <div class="chat-display" id="chatBox">
+                    <p><span class="timestamp">[04:44:01]</span> <span class="sys-msg">*** Channel Encrypted ***</span></p>
+                    <p><span class="timestamp">[04:44:10]</span> <span class="hacker-id">Ghost_Shadow:</span> Connection established. Payload ready.</p>
+                    <p><span class="timestamp">[04:44:15]</span> <span class="hacker-id">Void_Walker:</span> Copy that. Waiting for the signal.</p>
+                </div>
+                <div class="chat-input-row">
+                    <span class="prompt">root@anonymous:~$</span>
+                    <input type="text" id="chatInput" placeholder="Send encrypted packet..." autofocus>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
